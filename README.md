@@ -1,8 +1,6 @@
 # Bolt Pit
 
-**v0.3.3 · GameCube and Dolphin · Solo, split screen and online deathmatch**
-
-Bolt Pit is a free, Doom-based arena shooter for Nintendo GameCube. Play against bots, challenge a friend on the same screen or join an eight-fighter match online. The five arenas, two weapons, music and effects are built into each DOL. Offline play needs no external WAD, account or server.
+Bolt Pit is a free, Doom-based arena shooter for Nintendo GameCube & Dolphin. Play against bots, challenge a friend on the same screen or join an eight-fighter match online. The five arenas, two weapons, music and effects are built into each DOL. Offline play needs no external WAD, account or server.
 
 **[Find a server](https://boltpit-sb.duckdns.org/) · [Host a match](Server/README.md) · [Build from source](BUILD.md) · [Credits and licenses](CREDITS.md)**
 
