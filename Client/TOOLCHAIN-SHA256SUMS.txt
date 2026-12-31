@@ -1,0 +1,5 @@
+b2f7096da00e56be9752ada2453c8d4b538dbb0bad2315fb4a1416f01187ab77  devkitppc-binutils-2.47-2-linux_x86_64.pkg.tar.zst
+5a1144d515579eee73bb936ca36a8ea739b00d8cf32af3fa4dda21a039881bcd  devkitppc-crtls-2.1.0-1-any.pkg.tar.zst
+d27ec75b8e309608495712f95357b68792cad9868aa2abe53e957c5538722549  devkitppc-gcc-16.2.0-1-linux_x86_64.pkg.tar.zst
+2c5277c6b07a5558c9fd8e631d958c6d7784860aa55f5c320cb51371bc07e21b  devkitppc-newlib-4.6.0.20260123-4-any.pkg.tar.zst
+0c3394da451c9dfb3b428d9d61b044eb1eafb947b2b5090ff88525f55c785278  devkitppc-rules-1.2.1-1-any.pkg.tar.zst

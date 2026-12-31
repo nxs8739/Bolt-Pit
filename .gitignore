@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.log
+/Client/*/gc/
+/Server/gc/
+/build/
+head/
+/Client/*/linux/
+/Server/linux/
+score*.bin
+BoltPit.dol
+BoltPit-Debug.dol
+*-rebuilt.dol

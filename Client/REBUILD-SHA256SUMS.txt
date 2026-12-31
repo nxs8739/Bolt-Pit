@@ -1,0 +1,2 @@
+ecaa9efc223b1821cc0314e802f4c467207be37027f40e8b08d9861f26e6c4f3  build/Dolphin-Responsive-rebuilt.dol
+76c278328fdf8bcebed032d905f320ecc4ce6cc90ec056e87bdf884cc83ddb03  build/GameCube-Compat-rebuilt.dol
