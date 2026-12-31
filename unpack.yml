@@ -1,0 +1,20 @@
+name: Unpack Bolt Pit
+on:
+  push:
+    paths: ['.github/workflows/unpack.yml', 'BoltPit.tar.xz']
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - if: hashFiles('BoltPit.tar.xz') != ''
+        run: |
+          echo "93465dd746b34f2a9d52d9364ae8dc3e4a09949ab86948ee1a0e928225fcee84  BoltPit.tar.xz" | sha256sum -c -
+          tar -xJf BoltPit.tar.xz
+          sha256sum --quiet -c SHA256SUMS.txt
+          git rm BoltPit.tar.xz
+          git add -f -- Client Server LICENSES .gitattributes .gitignore *.md *.dol LICENSE SHA256SUMS.txt build-clients.sh
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m 'Import Bolt Pit v0.3.3'
+          git push
